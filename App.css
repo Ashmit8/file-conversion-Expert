@@ -1,0 +1,137 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.converter-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.file-section, .conversion-section, .action-section, .result-section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #3498db;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.file-input-wrapper input[type="file"] {
+  display: none;
+}
+
+.file-input-wrapper button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-right: 10px;
+}
+
+.file-info {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.options label {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.options input[type="radio"] {
+  margin-right: 10px;
+}
+
+.size-options {
+  margin-top: 15px;
+}
+
+.size-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.size-options input[type="range"] {
+  flex-grow: 1;
+}
+
+.convert-btn {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  width: 100%;
+}
+
+.convert-btn:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.result-section {
+  text-align: center;
+  padding: 20px;
+  background: #e8f5e9;
+  border-radius: 4px;
+}
+
+.download-btn {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.info-section {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.info-section h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.note {
+  font-style: italic;
+  color: #7f8c8d;
+  margin-top: 15px;
+}
